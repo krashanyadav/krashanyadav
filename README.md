@@ -12,7 +12,6 @@ Passionate about building scalable backend systems using modern technologies.
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3500&pause=1000&center=true&vCenter=true&width=650&lines=Backend+Developer;Node.js+%7C+Express.js+%7C+MongoDB;Microservices+Enthusiast;Docker+%7C+Redis+%7C+Nginx;Always+Learning+New+Technologies" />
   
-  ![](https://komarev.com/ghpvc/?username=krashan-yadav&style=for-the-badge)
 </p>
 ---
 
@@ -21,7 +20,7 @@ Passionate about building scalable backend systems using modern technologies.
 - 🎓 Final Year B.Tech Student
 - 🏫 Bansal Group of Institutes, Bhopal
 - 💻 Backend Developer (MERN Stack)
-- 🌱 Currently learning **System Design, Kubernetes and CI/CD**
+- 🌱 Currently learning **AI, Kubernetes and CI/CD**
 - 🏗️ Interested in **Scalable Backend Systems & Microservices**
 - 🎯 Looking for Backend Developer opportunities
 
@@ -103,9 +102,9 @@ A production-oriented backend built using **Microservices Architecture**.
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Krashan Yadav&show_icons=true&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api?username=krashan-yadav&show_icons=true&theme=tokyonight" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krashan Yadav&layout=compact&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krashan-yadav&layout=compact&theme=tokyonight" />
 
 </p>
 
