@@ -95,19 +95,6 @@ A production-oriented backend built using **Microservices Architecture**.
 - Advanced Redis
 - Advanced System Design
 
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=krashan yadav&show_icons=true&theme=tokyonight" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krashan yadav&layout=compact&theme=tokyonight" />
-
-</p>
-
 ---
 
 ## 📫 Connect With Me
