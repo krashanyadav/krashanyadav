@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Krashangopal Yadav</h1>
 
 <h3 align="center">
-Backend Developer | MERN Stack | Microservices | Node.js Enthusiast
+Backend Developer | MERN FullStack | Microservices | Node.js Enthusiast
 </h3>
 
 <p align="center">
