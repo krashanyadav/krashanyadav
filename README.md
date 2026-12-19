@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Krashangopal Yadav</h1>
 
 <h3 align="center">
-Backend Developer | MERN FullStack | Microservices | Node.js Enthusiast
+Fullstack Developer |Backend Developer | Microservices | Node.js Enthusiast
 </h3>
 
 <p align="center">
@@ -33,7 +33,11 @@ Passionate about building scalable backend systems using modern technologies.
 <img src="https://skillicons.dev/icons?i=js,nodejs,express,mongodb,redis,docker,nginx,git,github,java,vscode,postman" />
 
 </p>
-
+### Frontend
+- Reactjs
+- HTML
+- CSS
+- JavaScript
 ### Backend
 - Node.js
 - Express.js
@@ -61,12 +65,6 @@ Passionate about building scalable backend systems using modern technologies.
 - VS Code
 
 ---
-
-# 🚀 Featured Project
-
-## E-Commerce Microservices Backend
-
-A production-oriented backend built using **Microservices Architecture**.
 
 ### Features
 
@@ -101,7 +99,7 @@ A production-oriented backend built using **Microservices Architecture**.
 
 - 📧 Email : krashanyadav5@gmail.com
 - 💼 LinkedIn : https://www.linkedin.com/in/krashan-yadav-613344299?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
-- 🌐 Portfolio : Coming Soon
+- 🌐 Portfolio : https://portfolio-portfolio-ruby.vercel.app/
 
 ---
 
