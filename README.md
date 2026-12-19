@@ -19,7 +19,7 @@ Passionate about building scalable backend systems using modern technologies.
 
 - 🎓 Final Year B.Tech Student
 - 🏫 Bansal Group of Institutes, Bhopal
-- 💻 Backend Developer (MERN Stack)
+- 💻 Fullstack Developer (MERN Stack)
 - 🌱 Currently learning **AI, Kubernetes and CI/CD**
 - 🏗️ Interested in **Scalable Backend Systems & Microservices**
 - 🎯 Looking for Backend Developer opportunities
@@ -33,17 +33,19 @@ Passionate about building scalable backend systems using modern technologies.
 <img src="https://skillicons.dev/icons?i=js,nodejs,express,mongodb,redis,docker,nginx,git,github,java,vscode,postman" />
 
 </p>
-### Frontend
-- Reactjs
-- HTML
-- CSS
-- JavaScript
+
 ### Backend
 - Node.js
 - Express.js
 - REST APIs
 - JWT Authentication
 - Role-Based Authorization
+
+### Frontend
+- Reactjs
+- HTML
+- CSS
+- JavaScript
 
 ### Database
 - MongoDB
